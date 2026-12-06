@@ -17,15 +17,7 @@
 
 <div><em>A Relentless Learner</em></div>
 
-</div>
 
-<div align="center">
-  <img src="https://i.redd.it/vewwqeyihbaf1.jpeg" alt="Confused Meme" height="20" style="vertical-align: middle;">
-  <span style="font-size: 20px; font-style: italic;">I myself dunno what I am doing half of the time</span>
-  <img src="https://i.redd.it/vewwqeyihbaf1.jpeg" alt="Confused Meme" height="20" style="vertical-align: middle;">
-</div>
-
----
 
 <div align="center">
 <h3>Connect with me</h3>
